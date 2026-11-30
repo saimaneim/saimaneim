@@ -12,7 +12,7 @@
       <img width="300" height="170" alt="giphy" src="https://github.com/user-attachments/assets/6eaad3e8-c1da-4b4c-8158-70856ad550a8" />
     </td>
     <td>
-      <img width="300" height="170" src="https://tenor.com/i1TQw5LFpI9.gif" />
+      <img width="300" height="170" src="https://media1.tenor.com/m/Z0a1h7s1wG0AAAAd/rust-rust-lang.gif" />
     </td>
   </tr>
 </table>
