@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td>
-      <img width="300" height="170" src="https://media.tenor.com/m-MS3l7pLAUAAAAC/typescript-script.gif" />
+      <img width="300" height="170" src="https://media1.tenor.com/m/N9n4OyXMqXQAAAAC/bun-bunjs.gif" />
     </td>
     <td>
       <img width="300" height="170" src="https://media.tenor.com/S61VCO73mOAAAAAj/linux-tux.gif" />
