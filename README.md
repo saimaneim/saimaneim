@@ -1,18 +1,15 @@
-<table>
-  <tr>
-    <td>
-      <img width="300" height="170" src="https://media1.tenor.com/m/N9n4OyXMqXQAAAAC/bun-bunjs.gif" />
-    </td>
-    <td>
-      <img width="300" height="170" src="https://media.tenor.com/S61VCO73mOAAAAAj/linux-tux.gif" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img width="300" height="170" alt="giphy" src="https://github.com/user-attachments/assets/6eaad3e8-c1da-4b4c-8158-70856ad550a8" />
-    </td>
-    <td>
-      <img width="300" height="170" src="https://media1.tenor.com/m/Z0a1h7s1wG0AAAAd/rust-rust-lang.gif" />
-    </td>
-  </tr>
-</table>
+### Abrahan Acero
+
+AI engineer in Venezuela, working remotely. I build LLM systems that small businesses run every day, and I measure them.
+
+**Now**
+
+- **AutomatizadosAI**: email triage across up to 9 IMAP inboxes per client, invoice extraction with a local vision model, and WhatsApp messages turned into work orders. Health-data and prompt-injection filters run before any external model call, sensitive work stays on Ollama, and every action goes into a SHA-256 hash-chained audit log.
+- **[saispace](https://github.com/saimaneim/saispace)**: local memory for AI coding agents, in Rust (CLI, MCP server, desktop app). Every push runs `sai bench` and CI fails on regressions. Search Recall@5 is 0.93; held-out correction recall is 0.50, and that's the number I'm working on.
+
+**Also**
+
+- [saiblack](https://github.com/saimaneim/sai-black), a pure-black VS Code theme with 1,200+ installs.
+- Contributor to react-bits, midudev/porfolio.dev and midudev/100cosas.dev.
+
+[Portfolio](https://abrahan-acero.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abrahan-acero/) · [CV](https://abrahan-acero.vercel.app/Abrahan_Acero_CV.pdf) · abrahanacero.dev@gmail.com
