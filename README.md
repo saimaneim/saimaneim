@@ -1,6 +1,6 @@
 ### Abrahan Acero
 
-AI engineer and full-stack developer (TypeScript, React, Node.js), working remotely from Venezuela. I put LLMs into products people use, and I measure whether they work.
+AI Engineer (Forward Deployed), working remotely from Venezuela. I put AI agents into production, integrated with the tools each team already uses.
 
 Open to remote AI Engineer and Forward Deployed Engineer roles.
 
