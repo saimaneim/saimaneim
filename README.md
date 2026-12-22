@@ -1,7 +1,5 @@
 ### Abrahan Acero
 
-I'm an AI Engineer based in Venezuela. Recently I built AI agents that read invoices and sort email for companies in Spain. I also maintain [Saispace](https://github.com/saimaneim/Saispace), open-source memory so coding agents remember what you corrected last session.
-
 Open to remote AI Engineer and Forward Deployed Engineer roles.
 
 [Portfolio](https://abrahan-acero.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abrahan-acero/) · [CV](https://abrahan-acero.vercel.app/Abrahan_Acero_CV.pdf) · abrahanacero.dev@gmail.com
