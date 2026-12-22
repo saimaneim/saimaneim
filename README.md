@@ -1,6 +1,6 @@
 ### Abrahan Acero
 
-AI Engineer (Forward Deployed), working remotely from Venezuela. I put AI agents into production, integrated with the tools each team already uses.
+I'm an AI Engineer based in Venezuela. Recently I built AI agents that read invoices and sort email for companies in Spain. I also maintain [Saispace](https://github.com/saimaneim/Saispace), open-source memory so coding agents remember what you corrected last session.
 
 Open to remote AI Engineer and Forward Deployed Engineer roles.
 
