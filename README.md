@@ -1,5 +1,3 @@
-### Abrahan Acero
-
 <table>
   <tr>
     <td>
